@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Agentic Robotics",
+    "description": "Connecting perception, reasoning, planning and embodied action.",
+    "status": "Research direction",
+    "order": 1,
+    "featured": true,
+    "id": "agentic-robotics",
+    "body": "Overview\n\nConnecting perception, reasoning, planning and embodied action.\n\nThis project is presented as a research direction or concept, not a released product.\n\nResources\n\nPaper, code and demonstration links will be added when available.",
+    "image": "images/agentic-robotics.webp",
+    "video": "",
+    "links": []
+  },
+  {
+    "title": "Collective Intelligence",
+    "description": "Coordinated embodied agents with shared knowledge and trustworthy collaboration.",
+    "status": "Research direction",
+    "order": 2,
+    "featured": true,
+    "id": "collective-intelligence",
+    "body": "Overview\n\nCoordinated embodied agents with shared knowledge and trustworthy collaboration.\n\nThis project is presented as a research direction or concept, not a released product.\n\nResources\n\nPaper, code and demonstration links will be added when available.",
+    "image": "images/collective-intelligence.webp",
+    "video": "",
+    "links": []
+  },
+  {
+    "title": "RectifyFlow",
+    "description": "Cost-efficient edge–cloud collaboration for tool-using agents.",
+    "status": "Research manuscript",
+    "order": 3,
+    "featured": true,
+    "id": "rectifyflow",
+    "body": "Overview\n\nCost-efficient edge–cloud collaboration for tool-using agents.\n\nThe manuscript explores dual-view plan construction and dependency-aware plan rectification.\n\nResources\n\nPaper, code and demonstration links will be added when available.",
+    "image": "images/edge-cloud.webp",
+    "video": "",
+    "links": []
+  },
+  {
+    "title": "Embodied Data Engine",
+    "description": "Multimodal data infrastructure for physical interaction and human experience.",
+    "status": "Research concept",
+    "order": 4,
+    "featured": false,
+    "id": "embodied-data-engine",
+    "body": "Overview\n\nMultimodal data infrastructure for physical interaction and human experience.\n\nThis project is presented as a research direction or concept, not a released product.\n\nResources\n\nPaper, code and demonstration links will be added when available.",
+    "image": "images/embodied-data.webp",
+    "video": "",
+    "links": []
+  },
+  {
+    "title": "Trustworthy Agent Evaluation",
+    "description": "Assessing interaction, cognitive and behavioral risks.",
+    "status": "Research concept",
+    "order": 5,
+    "featured": false,
+    "id": "trustworthy-evaluation",
+    "body": "Overview\n\nAssessing interaction, cognitive and behavioral risks.\n\nThis project is presented as a research direction or concept, not a released product.\n\nResources\n\nPaper, code and demonstration links will be added when available.",
+    "image": "images/trustworthy-ai.webp",
+    "video": "",
+    "links": []
+  },
+  {
+    "title": "Self-Evolving Agents",
+    "description": "Transforming execution experience into knowledge and improved strategies.",
+    "status": "Research direction",
+    "order": 6,
+    "featured": false,
+    "id": "self-evolving-agents",
+    "body": "Overview\n\nTransforming execution experience into knowledge and improved strategies.\n\nThis project is presented as a research direction or concept, not a released product.\n\nResources\n\nPaper, code and demonstration links will be added when available.",
+    "image": "images/self-evolving.webp",
+    "video": "",
+    "links": []
+  }
+]

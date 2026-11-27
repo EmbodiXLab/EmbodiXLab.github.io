@@ -1,0 +1,4 @@
+---
+const {index=0}=Astro.props; const pts=Array.from({length:6},(_,i)=>[300+105*Math.cos(i*Math.PI/3),190+105*Math.sin(i*Math.PI/3)]);
+---
+<div class="graphic"><svg viewBox="0 0 600 380" aria-hidden="true"><rect width="600" height="380" fill="#e8e8e8"/>{Array.from({length:16},(_,i)=><path d={`M${i*40} 0V380M0 ${i*40}H600`} stroke="#d0d0d0" stroke-width=".7"/>)}<g fill="none" stroke="#222">{[45,85,125].map(r=><circle cx="300" cy="190" r={r}/>)}<path d="M80 190H520M300 35V345" stroke-dasharray="3 5"/>{pts.map(([x,y])=><path d={`M300 190L${x} ${y}`}/>)}</g>{pts.map(([x,y],i)=><circle cx={x} cy={y} r={i===index%6?15:6} fill="#111"/>)}<circle cx="300" cy="190" r="17" fill="#111"/><text x="16" y="23" font-size="11" font-family="monospace">SYSTEM STUDY / {String(index+1).padStart(2,'0')}</text></svg></div>

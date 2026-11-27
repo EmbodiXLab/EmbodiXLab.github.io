@@ -1,0 +1,7 @@
+---
+import '../styles/global.css';
+import {site,href} from '../data/content';
+const {title='Home',active=''}=Astro.props;
+const nav=[['research','Research'],['projects','Projects'],['publications','Publications'],['people','People'],['news','News'],['join','Join us']];
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="description" content={site.description}/><title>{title} — {site.name}</title></head><body><header class="shell"><a class="brand" href={href()}>{site.name}<small>{site.pi} / Research group</small></a><nav aria-label="Main navigation">{nav.map(([id,label])=><a href={href(id+'/')} aria-current={active===id?'page':undefined}>{label}</a>)}</nav></header><main><slot/></main><footer class="shell"><div>© {new Date().getFullYear()} {site.pi}<br/><small>Independent research group · Concept imagery is AI-generated, not experimental evidence</small></div><a href={`mailto:${site.email}`}>Contact ↗</a><a href={site.scholar}>Google Scholar ↗</a><a href={href('editor/')}>Content editor ↗</a></footer></body></html>
