@@ -1,0 +1,4 @@
+---
+import Graphic from './Graphic.astro';import {href,media} from '../data/content';const {item,index=0}=Astro.props;
+---
+<a class="project" href={href('projects/'+item.id+'/')}>{item.image?<img src={media(item.image)} alt={item.title} loading="lazy"/>:<Graphic index={index}/>}<div class="eyebrow">{item.status||'Research'} / {String(index+1).padStart(2,'0')}</div><h2>{item.title} ↗</h2><p>{item.description}</p></a>

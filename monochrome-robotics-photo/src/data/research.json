@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Agentic Robotics",
+    "description": "World modeling, task reasoning, skill execution and failure recovery.",
+    "order": 1,
+    "id": "agentic-robotics",
+    "body": "Research agenda\n\nWorld modeling, task reasoning, skill execution and failure recovery.\n\nThis is an ongoing research direction. Further results and resources will be added as they become available.",
+    "image": "images/agentic-robotics.webp",
+    "video": "",
+    "links": []
+  },
+  {
+    "title": "Collective Embodied Intelligence",
+    "description": "Multi-agent cognition, coordination, collaborative learning and emergence.",
+    "order": 2,
+    "id": "collective-intelligence",
+    "body": "Research agenda\n\nMulti-agent cognition, coordination, collaborative learning and emergence.\n\nThis is an ongoing research direction. Further results and resources will be added as they become available.",
+    "image": "images/collective-intelligence.webp",
+    "video": "",
+    "links": []
+  },
+  {
+    "title": "Trustworthy Embodied AI",
+    "description": "Interaction, cognitive and behavioral safety across autonomous systems.",
+    "order": 3,
+    "id": "trustworthy-ai",
+    "body": "Research agenda\n\nInteraction, cognitive and behavioral safety across autonomous systems.\n\nThis is an ongoing research direction. Further results and resources will be added as they become available.",
+    "image": "images/trustworthy-ai.webp",
+    "video": "",
+    "links": []
+  },
+  {
+    "title": "Edge–Cloud Intelligence",
+    "description": "Real-time local autonomy and collaborative cloud reasoning.",
+    "order": 4,
+    "id": "edge-cloud",
+    "body": "Research agenda\n\nReal-time local autonomy and collaborative cloud reasoning.\n\nThis is an ongoing research direction. Further results and resources will be added as they become available.",
+    "image": "images/edge-cloud.webp",
+    "video": "",
+    "links": []
+  },
+  {
+    "title": "Embodied Data & Evaluation",
+    "description": "Multimodal experience, simulation, feedback and rigorous benchmarks.",
+    "order": 5,
+    "id": "embodied-data",
+    "body": "Research agenda\n\nMultimodal experience, simulation, feedback and rigorous benchmarks.\n\nThis is an ongoing research direction. Further results and resources will be added as they become available.",
+    "image": "images/embodied-data.webp",
+    "video": "",
+    "links": []
+  },
+  {
+    "title": "Self-Evolving Agents",
+    "description": "Experience-driven knowledge acquisition and continual policy improvement.",
+    "order": 6,
+    "id": "self-evolving",
+    "body": "Research agenda\n\nExperience-driven knowledge acquisition and continual policy improvement.\n\nThis is an ongoing research direction. Further results and resources will be added as they become available.",
+    "image": "images/self-evolving.webp",
+    "video": "",
+    "links": []
+  }
+]
