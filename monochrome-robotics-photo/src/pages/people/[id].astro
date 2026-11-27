@@ -1,4 +1,0 @@
----
-import Base from '../../layouts/Base.astro';import {groups,href,media,external} from '../../data/content';export function getStaticPaths(){return groups['people'].map(item=>({params:{id:item.id},props:{item}}));}const {item}=Astro.props;const section='people';
----
-<Base title={item.title} active={section}><article class="article"><a class="cta" href={href(section+'/')}>← Back to people</a><div class="eyebrow">{item.status||section}</div><h1>{item.title}</h1><p>{item.description}</p>{item.image&&<img src={media(item.image)} alt={item.title}/>}{item.video&&<video controls preload="metadata" src={media(item.video)}/>}<p>{item.body}</p><div class="resource">{(item.links||[]).map((link:any)=><a class="cta" href={external(link.url)} target="_blank" rel="noopener">{link.label} ↗</a>)}</div></article></Base>

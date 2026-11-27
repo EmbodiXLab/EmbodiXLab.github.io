@@ -1,4 +1,0 @@
----
-import Base from '../../layouts/Base.astro';import Project from '../../components/Project.astro';import {groups,href,site} from '../../data/content';const section='people';const items=groups[section];
----
-<Base title="People." active={section}><section class="shell section"><div class="heading"><div><div class="eyebrow">INTELLIGENCE LAB / PEOPLE</div><h1>People.</h1></div><p>Researchers exploring autonomous intelligence.</p></div>{items.length===0?<p class="empty">Updates will appear here.</p>:null}<div class="rows" id="entries">{items.map((item,index)=><a class="row" data-entry href={href(section+'/'+item.id+'/')}><span class="eyebrow">{String(index+1).padStart(2,'0')}</span><h2>{item.title}</h2><p class="muted">{item.description}</p><span class="arrow">↗</span></a>)}</div></section></Base>
